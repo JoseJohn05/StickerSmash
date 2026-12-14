@@ -11,6 +11,7 @@ import IconButton from '@/components/icon-button';
 import CircleButton from '@/components/circle-button';
 import EmojiPicker from '@/components/emoji-picker';
 import EmojiList from '@/components/emoji-list';
+import EmojiSticker from '@/components/emoji-sticker';
 
 const PlaceholderImage = require('@/assets/images/background-image.png');
 
@@ -55,6 +56,7 @@ export default function Index() {
     <SafeAreaView style={styles.container}>
       <View style={styles.imageContainer}>
         <ImageViewer imgSource={PlaceholderImage} selectedImage={selectedImage} />
+        {pickedEmoji && <EmojiSticker imageSize={40} stickerSource={pickedEmoji} />}
       </View>
       {showAppOptions ? (
         <View style={styles.footerContainer}>
